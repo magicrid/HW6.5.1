@@ -1,6 +1,7 @@
 ﻿#include <iostream>
 
-int main(int argc, char** argv) {
+int main() 
+{
 	std::cout << "Hello from Docker container!!!";
-	return 0;
+	return EXIT_SUCCESS;
 }
